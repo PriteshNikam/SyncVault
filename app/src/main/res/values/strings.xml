@@ -1,0 +1,67 @@
+<resources>
+    <string name="app_name">SyncVault</string>
+
+    <!-- records -->
+    <string name="records_title">Vault</string>
+    <string name="records_empty_title">Your vault is empty</string>
+    <string name="records_empty_message">Add a record and it will be encrypted on this device and synced in the background.</string>
+    <string name="records_error">Couldn\'t load your records</string>
+    <string name="records_loading">Loading records</string>
+    <string name="action_add_record">Add record</string>
+    <string name="action_sync_now">Sync now</string>
+    <string name="action_sync_settings">Sync settings</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_retry">Retry</string>
+    <string name="record_deleted">Record deleted</string>
+    <string name="record_delete_failed">Couldn\'t delete the record</string>
+    <string name="sync_requested">Sync requested</string>
+    <string name="record_untagged">untagged</string>
+    <string name="record_tag">#%1$s</string>
+    <string name="record_updated">Updated %1$s</string>
+    <string name="record_item_description">%1$s, tag %2$s, %3$s</string>
+
+    <!-- sync status -->
+    <string name="status_pending">Pending</string>
+    <string name="status_synced">Synced</string>
+    <string name="status_failed">Failed</string>
+    <string name="sync_in_progress">Syncing…</string>
+    <string name="sync_waiting_for_network">Waiting for network…</string>
+    <string name="sync_last_synced">Last synced %1$s</string>
+    <string name="sync_never">Not synced yet</string>
+    <string name="sync_last_failed">Last sync failed, it will retry automatically</string>
+
+    <!-- editor -->
+    <string name="editor_new_title">New record</string>
+    <string name="editor_edit_title">Edit record</string>
+    <string name="editor_field_title">Title</string>
+    <string name="editor_field_body">Secret note</string>
+    <string name="editor_field_tag">Tag (optional)</string>
+    <string name="editor_char_count">%1$d / %2$d</string>
+    <string name="editor_encryption_hint">Encrypted with a hardware-backed key before it is stored.</string>
+    <string name="action_save">Save</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="editor_delete_title">Delete this record?</string>
+    <string name="editor_delete_message">It is removed from this device now and from the server on the next sync.</string>
+    <string name="editor_load_failed">Couldn\'t open this record</string>
+    <string name="editor_not_found">This record no longer exists</string>
+    <string name="editor_save_failed">Couldn\'t save the record, please try again</string>
+    <string name="error_title_required">Title is required</string>
+    <string name="error_title_too_long">Title is too long</string>
+    <string name="error_body_required">Note can\'t be empty</string>
+    <string name="error_body_too_long">Note is too long</string>
+    <string name="error_tag_too_long">Tag is too long</string>
+
+    <!-- settings -->
+    <string name="settings_title">Sync settings</string>
+    <string name="settings_periodic_title">Background sync</string>
+    <string name="settings_periodic_summary">Push pending changes every %1$d minutes</string>
+    <string name="settings_constraints_title">Runs only when</string>
+    <string name="settings_constraint_unmetered">Connected to an unmetered network (Wi-Fi)</string>
+    <string name="settings_constraint_charging">The device is charging</string>
+    <string name="settings_constraint_backoff">Failed attempts retry with exponential backoff</string>
+    <string name="settings_manual_title">Sync now</string>
+    <string name="settings_manual_summary">Runs as soon as any network is available</string>
+    <string name="settings_status_title">Status</string>
+    <string name="settings_backend_note">Backend is simulated on device with random latency and occasional server errors.</string>
+</resources>
