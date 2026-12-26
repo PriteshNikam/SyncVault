@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_primary">#FF0F766E</color>
+    <color name="brand_on_primary">#FFFFFFFF</color>
+    <color name="brand_primary_container">#FFB2F0E6</color>
+    <color name="brand_on_primary_container">#FF00201C</color>
+    <color name="brand_secondary">#FF4A635F</color>
+    <color name="brand_on_secondary">#FFFFFFFF</color>
+    <color name="brand_background">#FFF5FBF9</color>
+    <color name="brand_on_background">#FF171D1C</color>
+    <color name="brand_surface">#FFF5FBF9</color>
+    <color name="brand_on_surface">#FF171D1C</color>
+    <color name="brand_surface_variant">#FFDAE5E2</color>
+    <color name="brand_on_surface_variant">#FF3F4947</color>
+    <color name="brand_error">#FFBA1A1A</color>
+
+    <color name="status_pending_container">#FFFFE9B3</color>
+    <color name="status_on_pending_container">#FF5C4300</color>
+    <color name="status_synced_container">#FFCDEFD3</color>
+    <color name="status_on_synced_container">#FF0B4F1D</color>
+    <color name="status_failed_container">#FFFFDAD6</color>
+    <color name="status_on_failed_container">#FF7A1410</color>
+
+    <color name="swipe_delete_background">#FFBA1A1A</color>
+    <color name="swipe_delete_content">#FFFFFFFF</color>
+
+    <color name="ic_launcher_background">#FF0F766E</color>
+    <color name="ic_launcher_cloud">#FFFFFFFF</color>
+</resources>
